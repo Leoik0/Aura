@@ -3,7 +3,7 @@ import { Routes, Route, Navigate, useNavigate } from "react-router-dom";
 import { doc, getDoc } from "firebase/firestore";
 import Login from "./pages/Login";
 import Rank from "./pages/Rank";
-import AuraTest from "./components/auraTest";
+import AuraTest from "./components/AuraTest";
 import { db } from "./config/firebase";
 
 export default function App() {
